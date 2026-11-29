@@ -1,10 +1,8 @@
 from src.embeddings.factory import create_embedding_model
 from src.database.qdrantdb.qdrant_db import QdrantDB
-from pathlib import Path
-from src.ingestion.parsers.pypdf_parser import PypdfParser
-from src.ingestion.chunkers.fixed_size_chunker import FixedSizeChunker
 from src.evaluation.relevance.page_matcher import PageRelevanceMatcher
 from src.evaluation.metrics.ranking import Ranking
+from src.evaluation.datasets.financebench_loader import FinanceBenchLoader
 
 embedding_model = create_embedding_model(
     model_name="BAAI/bge-small-en-v1.5",
@@ -14,54 +12,54 @@ embedding_model = create_embedding_model(
 db = QdrantDB(
     url="http://localhost:6333",
     embeddings=embedding_model,
-    collection_name="financebench_baseline",
+    collection_name="financebench_baseline"
 )
 
 db.initialize()
-# parser = PypdfParser()
 
-# chunker = FixedSizeChunker(
-#     chunk_size=500,
-#     chunk_overlap=50
-# )
-
-# document = parser.parse(
-#     Path("src/data/raw/financebench/3M_2018_10K.pdf")
-# )
-
-# chunks = chunker.chunk(document)
-
-# # Temporary debugging code
-# for chunk in chunks:
-#     if 60 in chunk.page_numbers:
-#         print("Chunk ID:", chunk.chunk_id)
-#         print(chunk.text)
-#         print("-" * 60)
-
-
-from src.evaluation.datasets.financebench_loader import FinanceBenchLoader
-
+# Load evaluation dataset
 loader = FinanceBenchLoader()
 samples = loader.load()
 
 sample = samples[0]
 
-query = (
-    "What is the FY2018 capital expenditure amount "
-    "(in USD millions) for 3M? Give a response to the "
-    "question by relying on the details shown in the "
-    "cash flow statement."
-)
-
-results = db.search(query, top_k=20)
+results = db.search(sample.query, top_k=20)
 
 matcher = PageRelevanceMatcher()
-relevance = [
-    matcher.is_relevant(chunk, sample)
+
+# Extract unique ground-truth pages
+ground_truth_pages = {
+    (evidence.document_id, evidence.page_number)
+    for evidence in sample.evidence
+}
+
+# Identify matched pages for each retrieved chunk
+matched_pages = [
+    matcher.get_matched_pages(chunk, sample)
     for chunk, score in results
 ]
 
-print("reciprocal_rank_at_k@1:", Ranking.reciprocal_rank_at_k(relevance, 1))
-print("reciprocal_rank_at_k@5:",  Ranking.reciprocal_rank_at_k(relevance, 5))
-print("reciprocal_rank_at_k@10:",  Ranking.reciprocal_rank_at_k(relevance, 10))
-print("reciprocal_rank_at_k@20:",  Ranking.reciprocal_rank_at_k(relevance, 20))
+# Convert matched pages into binary relevance
+relevance = [
+    bool(pages) for pages in matched_pages
+]
+
+# Calculate metrics
+print("Query:", sample.query)
+print("Ground truth:", ground_truth_pages)
+print("Relevance:", relevance)
+
+for k in [1, 5, 10, 20]:
+    print(f"\n--- Metrics @ {k} ---")
+
+    print("Hit:", Ranking.hit_at_k(relevance, k))
+
+    print("RR:", Ranking.reciprocal_rank_at_k(relevance, k))
+
+    print("Precision:", Ranking.precision_at_k(relevance, k))
+
+    print("Recall:", Ranking.recall_at_k(
+        matched_pages,
+        ground_truth_pages,
+        k
+    ))

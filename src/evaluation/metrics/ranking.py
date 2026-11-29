@@ -25,3 +25,10 @@ class Ranking:
                 total+=1
         return total / k
     
+    @staticmethod
+    def recall_at_k( matched_pages: list[set[tuple[str, int]]], ground_truth_pages: set[tuple[str, int]], k: int) -> float:
+        result = set()
+        for i in range( min( len(matched_pages) , k ) ):
+            result.update(matched_pages[i])
+        return len(result) / len(ground_truth_pages) if len(ground_truth_pages) > 0 else 0.0
+    
