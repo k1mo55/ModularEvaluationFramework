@@ -62,9 +62,9 @@ evaluator = RetrievalEvaluator(
     matcher=matcher
 )
 
-result = evaluator.evaluate_query(
-    sample=samples[0],
+result = evaluator.evaluate_dataset(
+    samples=[samples[0]],
     k_values=[1, 5, 10, 20]
 )
 
-pprint(result)
+pprint(result["aggregate_metrics"])
