@@ -1,17 +1,11 @@
 from src.embeddings.factory import create_embedding_model
 from src.database.qdrantdb.qdrant_db import QdrantDB
-from src.evaluation.relevance.page_matcher import PageRelevanceMatcher
-from src.evaluation.metrics.ranking import Ranking
 from src.evaluation.datasets.financebench_loader import FinanceBenchLoader
-from src.ingestion.parsers.docling_parser import DoclingParser
-from pathlib import Path
-from src.ingestion.chunkers.fixed_size_chunker import FixedSizeChunker
+from src.evaluation.relevance.page_matcher import PageRelevanceMatcher
 from src.evaluation.evaluator import RetrievalEvaluator
 from pprint import pprint
-
-
-
-parser = DoclingParser()
+from pathlib import Path
+import json
 
 
 embedding_model = create_embedding_model(
@@ -22,38 +16,13 @@ embedding_model = create_embedding_model(
 db = QdrantDB(
     url="http://localhost:6333",
     embeddings=embedding_model,
-    collection_name="financebench_docling_baseline"
+    collection_name="docling_bge_small_fixed_500_50"
 )
 
 db.initialize()
 
-
-# # PARSING DOCS !!!
-# document = parser.parse(
-#     Path("src/data/raw/financebench/3M_2018_10K.pdf")
-# )
-
-# chunker = FixedSizeChunker(
-#     chunk_size=500,
-#     chunk_overlap=50
-# )
-
-# chunks = chunker.chunk(document)
-
-# db.add_chunks(chunks)
-
-# print("Indexed chunks:", len(chunks))
-
-
-
-
-# Load evaluation dataset
 loader = FinanceBenchLoader()
 samples = loader.load()
-
-sample = samples[0]
-
-results = db.search(sample.query, top_k=20)
 
 matcher = PageRelevanceMatcher()
 
@@ -63,8 +32,19 @@ evaluator = RetrievalEvaluator(
 )
 
 result = evaluator.evaluate_dataset(
-    samples=[samples[0]],
+    samples=samples,
     k_values=[1, 5, 10, 20]
 )
 
 pprint(result["aggregate_metrics"])
+
+# Save experiment results
+output_dir = Path("results")
+output_dir.mkdir(exist_ok=True)
+
+output_path = output_dir / "docling_bge_small_fixed_500_50.json"
+
+output_path.write_text(
+    json.dumps(result, indent=2),
+    encoding="utf-8"
+)

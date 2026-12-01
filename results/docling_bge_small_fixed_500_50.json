@@ -1,0 +1,4381 @@
+{
+  "total_queries": 150,
+  "aggregate_metrics": {
+    "1": {
+      "hit_rate": 0.10666666666666667,
+      "mrr": 0.10666666666666667,
+      "mean_precision": 0.10666666666666667,
+      "mean_recall": 0.09666666666666666
+    },
+    "5": {
+      "hit_rate": 0.22,
+      "mrr": 0.15233333333333335,
+      "mean_precision": 0.05733333333333333,
+      "mean_recall": 0.2
+    },
+    "10": {
+      "hit_rate": 0.31333333333333335,
+      "mrr": 0.1653941798941799,
+      "mean_precision": 0.04133333333333333,
+      "mean_recall": 0.2833333333333333
+    },
+    "20": {
+      "hit_rate": 0.42,
+      "mrr": 0.17314241245510598,
+      "mean_precision": 0.029666666666666668,
+      "mean_recall": 0.38333333333333336
+    }
+  },
+  "query_results": [
+    {
+      "query_id": "financebench_id_03029",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04672",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00499",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01226",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01865",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00807",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00941",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01858",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.125,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.125,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02987",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 0.5
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_07966",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.1111111111111111,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.1111111111111111,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04735",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_07507",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.1,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.1,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03856",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.09090909090909091,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00438",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00591",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01319",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00540",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.2,
+          "recall": 0.5
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.15,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_10420",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_06655",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_08135",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_08286",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.14285714285714285,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.14285714285714285,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03882",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01935",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00799",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01079",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01148",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.125,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.125,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00684",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01936",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01928",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01930",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03069",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00222",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00995",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01198",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.07692307692307693,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00917",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01279",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00563",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00757",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00476",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01028",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00723",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00720",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01351",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01964",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01981",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_05718",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04254",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 0.5
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00070",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02608",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04417",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00685",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01077",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01275",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00288",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00460",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01902",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04660",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03838",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.0625,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_07661",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_10285",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00517",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.2,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01091",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.06666666666666667,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00678",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01290",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00464",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00494",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00585",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03473",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.08333333333333333,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_09724",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.08333333333333333,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_06272",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.1111111111111111,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.1111111111111111,
+          "precision": 0.1,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_10130",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02981",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01346",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.09090909090909091,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00005",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04209",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_05915",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00790",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01107",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 0.5
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01244",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00839",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00822",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.125,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.125,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04103",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03471",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.14285714285714285,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.14285714285714285,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04854",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.25,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.25,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.25,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_10136",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00956",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00669",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00711",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00651",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01484",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01488",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01490",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01491",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01487",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00299",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02119",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00206",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00394",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02049",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_10499",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04412",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 0.5
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 0.5
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03031",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.08333333333333333,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03718",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04171",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.0625,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03849",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.058823529411764705,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01254",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00382",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01911",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01912",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00407",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04700",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00552",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04458",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03282",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.05555555555555555,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04302",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03531",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04080",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 0.5
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01163",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00080",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04980",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.05555555555555555,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01009",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00735",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01328",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_03620",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04481",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01482",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.16666666666666666,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00705",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.6,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.3,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.15,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00882",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.3,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.15,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01474",
+      "metrics": {
+        "1": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 1.0,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_01476",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.4,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00302",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00702",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02416",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.07692307692307693,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00283",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00724",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02419",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00746",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.5,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00521",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.07142857142857142,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00601",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00603",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00605",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00606",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.09090909090909091,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00859",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_02024",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.14285714285714285,
+          "precision": 0.1,
+          "recall": 0.5
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.14285714285714285,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00216",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00215",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.05263157894736842,
+          "precision": 0.05,
+          "recall": 0.5
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_00566",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.2,
+          "recall": 1.0
+        },
+        "10": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.1,
+          "recall": 1.0
+        },
+        "20": {
+          "hit": 1,
+          "rr": 0.3333333333333333,
+          "precision": 0.05,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_06247",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_04784",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    },
+    {
+      "query_id": "financebench_id_06741",
+      "metrics": {
+        "1": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "5": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "10": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "20": {
+          "hit": 0,
+          "rr": 0.0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      }
+    }
+  ]
+}
