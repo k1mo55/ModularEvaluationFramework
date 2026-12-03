@@ -54,7 +54,8 @@ class QdrantDB(VectorDB):
             ids.append( str(uuid5(NAMESPACE_URL, chunk.chunk_id)) )
         self.vector_store.add_documents(
             documents=documents,
-            ids=ids
+            ids=ids,
+            batch_size = 256
         )
                 
     

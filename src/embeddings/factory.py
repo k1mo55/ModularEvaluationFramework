@@ -4,7 +4,7 @@ from langchain_huggingface import HuggingFaceEmbeddings
 
 def create_embedding_model(model_name: str, 
                            device: str = "cuda",
-                           batch_size: int = 32,normalize: bool = True,query_prefix: str = "",document_prefix: str = ""
+                           batch_size: int = 128,normalize: bool = True,query_prefix: str = "",document_prefix: str = ""
                         ) -> Embeddings:
     return HuggingFaceEmbeddings(
         model_name=model_name,
